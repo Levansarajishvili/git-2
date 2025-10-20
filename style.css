@@ -1,0 +1,156 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display:grid;
+    grid-template-rows: 10em 50vh auto 10em;
+    grid-template-columns: 1fr 5fr 2fr 1fr;
+    grid-template-areas: "header header header header" 
+    "hero hero hero hero"
+    ". main sidebar ."
+    "footer footer footer footer";
+    grid-column-gap:3.5rem;
+}
+
+header {
+    grid-area: header;
+}
+
+header,
+footer {
+    background: black;
+    color: yellow;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.header-title,
+.footer-title {
+    font-size: 44px;
+}
+
+header nav {
+    text-align: center;
+    display: flex;
+    justify-content: space-between;
+}
+
+header nav button {
+    background: black;
+    color: yellow;
+    font-size: 18px;
+    margin-left: 20px;
+}
+
+header nav button:hover{
+    color: #fff;
+    text-decoration: underline;
+}
+
+.hero {
+   grid-area: hero;
+   background: yellow;
+   display: flex;
+   flex-direction: column;
+   align-items: center;
+   justify-content: center;
+}
+
+.hero-title {
+    font-size: 74px;
+    margin: 0;
+}
+
+.hero-subtitle {
+    color: #fff;
+    font-size: 34px;
+    margin: 0;
+}
+
+main {
+    grid-area: main;
+}
+
+aside {
+    grid-area: sidebar;
+    background: rgb(184, 184, 184);
+    padding: 2em;
+}
+
+footer {
+    grid-area: footer;
+}
+
+footer nav {
+    text-align: center;
+    display: flex;
+    justify-content: space-between;
+}
+
+footer nav button {
+    background: black;
+    color: yellow;
+    font-size: 18px;
+    margin-left: 20px;
+}
+
+footer nav button:hover{
+    color: #fff;
+    text-decoration: underline;
+}
+
+
+// card
+
+main .card {
+    display: grid;
+    grid-template-columns: 1fr 3fr;
+    grid-template-rows: min-content auto;
+    grid-template-areas: "img title" "img content";    
+}
+
+main .card {
+    border: none;
+    box-shadow: 8px 8px 8px 8px grey;
+    margin-bottom: 20px;
+    padding: 0.7rem;
+    display: flex;
+}
+
+main .card:hover {
+    transform: scale(1.05);
+    transition: 0.3s;
+}
+
+main h1 {
+    margin-bottom: 20px;
+}
+
+.card img {
+    width: 7rem;
+    height: 5rem;
+    margin-right: 0.7rem;
+}
+
+.card-title {
+    grid-area: title;
+    margin-bottom: 0.7rem;
+}
+
+.card-content {
+    grid-area: content;
+}
+
+.card-content p {
+    margin-bottom: 0.7rem;
+}
+
+.card-content a {
+    color: rgb(71, 71, 240);
+}
+
+
